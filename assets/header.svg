@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Heman Bonjaq</title>
+  <desc id="d">Heman Bonjaq, founder of SATZ Systems. I build AI into a company's daily work, on your data and rules. Your people approve.</desc>
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="50%" r="50%"><stop offset="0" stop-color="#2B46FF" stop-opacity="0.34"/><stop offset="1" stop-color="#2B46FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="6%" cy="0%" r="45%"><stop offset="0" stop-color="#C8F53C" stop-opacity="0.10"/><stop offset="1" stop-color="#C8F53C" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="#0F1012"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow2)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#24262B"/>
+
+  <text x="72" y="84" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4" fill="#A3A49D">FOUNDER, SATZ SYSTEMS</text>
+  <rect x="72" y="102" width="56" height="5" rx="2.5" fill="#C8F53C"><animate attributeName="width" values="56;120;56" dur="4s" repeatCount="indefinite"/></rect>
+  <text x="68" y="196" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" letter-spacing="-2.5" fill="#F5F5F1">Heman <tspan fill="#C8F53C">Bonjaq</tspan></text>
+  <text x="72" y="244" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="500" fill="#F5F5F1" fill-opacity="0.88">I build AI into a company's daily work.</text>
+  <text x="72" y="278" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#A3A49D">On your data, systems and rules. Your people approve.</text>
+
+  <!-- decision card: the AI recommends, a person signs -->
+  <rect x="810" y="86" width="320" height="170" rx="18" fill="#15171A" stroke="#24262B" transform="translate(-16 -16)" opacity="0.55"/>
+  <rect x="810" y="86" width="320" height="170" rx="18" fill="#15171A" stroke="#24262B" transform="translate(-8 -8)" opacity="0.8"/>
+  <rect x="810" y="86" width="320" height="170" rx="18" fill="#1A1C20" stroke="#2D2F35"/>
+  <text x="834" y="122" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#A3A49D">NEEDS YOUR SIGN-OFF</text>
+  <text x="834" y="156" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F5F5F1">Over the limit: a person decides</text>
+  <text x="834" y="182" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#A3A49D">AI recommends: approve, with its reasons</text>
+  <rect x="834" y="204" width="104" height="34" rx="17" fill="#C8F53C"/>
+  <text x="886" y="226" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F1012">Approve</text>
+  <rect x="950" y="204" width="104" height="34" rx="17" fill="none" stroke="#2D2F35"/>
+  <text x="1002" y="226" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F5F5F1">Send back</text>
+</svg>
