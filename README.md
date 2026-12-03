@@ -32,7 +32,7 @@
 - **AI with a person in charge.** In Powerhour a rule engine picks who to call and when, the AI writes the review and the proposed next step, and you approve or change it. It is the principle SATZ builds into client work: the AI decides what your policy covers, a named person decides the rest.
 - **AI that is checked, not trusted.** Powerhour validates every model answer in code. The [enterprise gateway](https://github.com/heman-B/ai-enterprise-gateway) puts a hash-chained audit log, per-tenant token budgets and German PII redaction between your apps and the model providers.
 - **Your data stays where you put it.** Powerhour keeps its database, recordings and transcription on your own machine; the gateway redacts personal data before a request leaves for an external model.
-- **Working across the stack.** A mobile app (Expo, Supabase), a document-and-visa prototype (FastAPI, Next.js) and a written playbook for running LLMs in production.
+- **Working across the stack.** A mobile app (Expo, Supabase), a document-and-visa prototype (FastAPI, Next.js) and a field manual for long Claude agent sessions.
 
 <br>
 
@@ -42,7 +42,7 @@
 |---|---|---|
 | [**Powerhour**](https://github.com/heman-B/powerhour) | Local Windows app that works a B2B call list through your Android phone for one hour, records your side and coaches you. | TypeScript, React, Node, SQLite |
 | [**ai-enterprise-gateway**](https://github.com/heman-B/ai-enterprise-gateway) | One API in front of Anthropic, OpenAI, Gemini and Ollama: cost-based routing, failover, German PII redaction, token budgets, tamper-evident audit log. | Python, FastAPI, Redis, PostgreSQL, Docker |
-| [**llm-engineering**](https://github.com/heman-B/llm-engineering) | A written playbook for running LLMs in production: context handling, cost-based model choice, failure patterns and recovery. | Markdown |
+| [**llm-engineering**](https://github.com/heman-B/llm-engineering) | A field manual for working with Claude in long agent sessions: context limits, model and cost choices, failure recovery. | Markdown |
 | [**APP---EVENTY**](https://github.com/heman-B/APP---EVENTY) | Event-planning mobile app: events, RSVPs, in-event chat, maps, push notifications. | React Native (Expo), TypeScript, Supabase |
 | [**VISA---ENGINE**](https://github.com/heman-B/VISA---ENGINE) | MVP for German Blue Card applications: AI document extraction plus a scraped mirror of the Anabin university database. | FastAPI, Next.js, Playwright, Supabase |
 <br>
